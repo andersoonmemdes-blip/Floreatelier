@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff4f7">
+<title>Cadastro ou login | Floreatelier</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/conta.js" defer></script>
+</head>
+<body>
+<main class="account-page" id="inicio">
+<a href="index.html">Voltar ao início da loja</a>
+<h1 id="account-title">Criar uma conta</h1>
+<nav class="account-switch" aria-label="Opções da conta">
+<a href="conta.html" data-mode="cadastro" aria-current="page">Cadastro</a>
+<a href="conta.html#login" data-mode="login">Login</a>
+</nav>
+<p class="account-note">Prévia do cadastro e do login. Use dados fictícios para testar. A criação de contas ainda depende da ativação da autenticação.</p>
+<form class="account-form" id="cadastro">
+<label>Nome completo <input autocomplete="name" required placeholder="Ex.: Maria Silva"></label>
+<label>E-mail <input type="email" autocomplete="email" required placeholder="Ex.: maria@email.com"></label>
+<label>Telefone (opcional) <input type="tel" autocomplete="tel" placeholder="Ex.: (11) 99999-9999"></label>
+<label>Senha <input id="new-password" type="password" autocomplete="new-password" minlength="8" required></label>
+<label>Confirmar senha <input id="confirm-password" type="password" autocomplete="new-password" minlength="8" required></label>
+<button class="button" type="submit">Criar uma conta</button>
+</form>
+<form class="account-form" id="entrar" hidden>
+<label>E-mail <input type="email" autocomplete="username" required></label>
+<label>Senha <input type="password" autocomplete="current-password" required></label>
+<button class="button" type="submit">Entrar</button>
+</form>
+<section class="account-providers" aria-labelledby="providers-title">
+<h2 id="providers-title">Outras opções de acesso</h2>
+<button type="button" data-provider="Google">Continuar com Google</button>
+<button type="button" data-provider="Telefone">Continuar com telefone</button>
+</section>
+<p class="account-note" id="account-status" role="status"></p>
+</main>
+</body>
+</html>
